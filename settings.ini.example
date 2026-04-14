@@ -1,5 +1,4 @@
 [Paths]
-source_folder = D:\VISW
+source_folder = ./source_file
 dbf_folder = ./dbf_data
 database_path = ./database/database.db
-
