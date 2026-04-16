@@ -10,6 +10,9 @@ venv/
 # Database
 *.db
 
+# Local config
+settings.ini
+
 # OS
 .DS_Store
 Thumbs.db

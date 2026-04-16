@@ -77,10 +77,15 @@ streamlit/
 ├── data_processor.py   # 資料處理模組
 ├── database_utils.py   # 資料庫工具模組
 ├── requirements.txt    # 套件需求檔案
-├── settings.ini        # 設定檔
+├── settings.ini.example # 設定範本（程式首次執行會自動建立 settings.ini）
 ├── run_dashboard.bat   # 啟動批次檔
 └── README.md          # 說明文件
 ```
+
+## 設定檔
+
+- 首次執行時，程式會自動建立 `settings.ini`
+- 如需預先調整路徑，可先複製 `settings.ini.example` 為 `settings.ini` 再修改
 
 ## 技術支援
 由Cursor/claude-3.5-sonnet提供技術支援
